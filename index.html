@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>蓝盾安全助手</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    min-height:100vh;
+    background:linear-gradient(180deg,#dff3ff,#f4fbff);
+    font-family:-apple-system, sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+  }
+  .card {
+    width:100%;
+    max-width:380px;
+    background:#ffffff;
+    border-radius:22px;
+    padding:32px 24px;
+    box-shadow:0 10px 30px rgba(60,140,220,0.18);
+    text-align:center;
+  }
+  .shield {
+    width:90px;height:90px;
+    margin:0 auto 18px;
+    border-radius:50%;
+    background:#bfe6ff;
+    display:flex;align-items:center;justify-content:center;
+    font-size:48px;
+  }
+  h1 { color:#1769b3; font-size:26px; margin-bottom:6px; }
+  .en { color:#5a8bb8; letter-spacing:2px; font-size:13px; margin-bottom:20px; }
+  .notice {
+    background:#eef8ff;
+    border:1px solid #c9e6fb;
+    color:#3b6486;
+    border-radius:14px;
+    padding:14px;
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:22px;
+  }
+  button {
+    width:100%;
+    border:none;
+    background:#3498eb;
+    color:white;
+    padding:14px;
+    border-radius:14px;
+    font-size:17px;
+  }
+  button:active { background:#247bc4; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="shield">🛡️</div>
+    <h1>蓝盾安全助手</h1>
+    <div class="en">BLUE SHIELD ASSISTANT</div>
+    <div class="notice">
+      v0.1 网页演示版<br>
+      不是专业杀毒，不能查杀手机病毒<br>
+      仅做安全自查与处理指引演示
+    </div>
+    <button onclick="alert('演示按钮：这里以后放安全自查清单')">开始安全自查</button>
+  </div>
+</body>
+  </html>
